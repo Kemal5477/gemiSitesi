@@ -1,0 +1,13 @@
+
+.hepsi div ul li .button {
+    width: 280px !important;   
+    justify-content: center;   
+    margin-bottom: 10px;        
+}
+
+
+.hepsi div ul {
+    list-style-type: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}

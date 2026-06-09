@@ -1,0 +1,19 @@
+            .hepsi {/*her şeyi ortala*/
+             display: flex ;          
+             flex-direction: column ;
+             justify-content: center;
+             align-items: center ;
+             text-align: center ; 
+             min-height: 100vh ; 
+           }
+             .kayit,.giris {
+               display: flex;
+               align-items: center;
+               gap: 15px; 
+             }
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('resimler/gemi.png') no-repeat center center / cover fixed !important;
+    min-height: 100vh !important;
+    margin: 0;
+}

@@ -1,0 +1,36 @@
+ body {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('resimler/gemi.png') no-repeat center center / cover fixed !important;
+    min-height: 100vh !important;
+    margin: 0;
+}
+
+.hepsi {
+    display: flex;            
+    flex-direction: column;    
+    justify-content: center;  
+    align-items: center; 
+    min-height: 100vh;
+}
+
+.kayit {
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    width: 650px;  
+    margin-bottom: 15px; 
+}
+
+
+.kayit label {
+    width: 220px;             
+    text-align: right;       
+    white-space: nowrap;      
+    padding-right: 15px;    
+}
+
+
+.kayit .input {
+    flex: 1;                  
+    max-width: 430px; 
+}
